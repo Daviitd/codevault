@@ -2,8 +2,7 @@
 
 ## 1. Información General
 
-- **Nombre del proyecto:** CodeVault  
-- **Nombre del estudiante:** Daniel David Gomez Riobo 
+- **Nombre del proyecto:** CodeVault   
 - **Fecha:** Febrero 2026
 - [**Web**](https://codevault-dev.manus.space/)
 
